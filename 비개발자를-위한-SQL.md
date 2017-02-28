@@ -4,7 +4,7 @@
 
 ## MySQL용 GUI 클라이언트 설치하기
 > heidsql     
-https://www.heidisql.com/
+https://www.heidisql.com/   
 > workbench    
 https://dev.mysql.com/downloads/workbench/
 
