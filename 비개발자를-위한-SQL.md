@@ -1,6 +1,10 @@
 # 준비물
 ### MySQL or MariaBD 설치하기
-> https://dev.mysql.com/downloads/mysql/
+MAMP 설치를 권장합니다.
+> https://www.mamp.info/en/downloads/   
+
+MySQL 서버   
+> https://dev.mysql.com/downloads/mysql/   
 
 ### MySQL용 GUI 클라이언트 설치하기
 > heidsql(window 전용)     
