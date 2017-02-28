@@ -7,7 +7,7 @@
 https://www.heidisql.com/   
 > workbench    
 https://dev.mysql.com/downloads/workbench/   
-> Sequelpro
+> Sequelpro   
 https://www.sequelpro.com/
 
 
