@@ -1,19 +1,18 @@
 # 준비물
-## MySQL or MariaBD 설치하기
+### MySQL or MariaBD 설치하기
 > https://dev.mysql.com/downloads/mysql/
 
-## MySQL용 GUI 클라이언트 설치하기
+### MySQL용 GUI 클라이언트 설치하기
 > heidsql     
 https://www.heidisql.com/   
 > workbench    
 https://dev.mysql.com/downloads/workbench/
 
-## 데이터 DUMP
+### 데이터 DUMP
 > SQL 첫걸음(한빛미디어)
 www.hanbit.co.kr/exam/2231
 
-
-## 설치후 기본 세팅
+### 설치후 기본 세팅
 ```
 > mysql -uroot -p
 Enter Password: 
@@ -24,7 +23,6 @@ mysql> use sample;
 mysql> SELECT * FROM sample21;
 mysql> exit; 
 ```
-
 
 # DBMS 란?
 ## Database Management System
