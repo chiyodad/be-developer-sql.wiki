@@ -1,9 +1,33 @@
-# BEDEVELOPER SQL
-
 # 준비물
+## MySQL or MariaBD 설치하기
+> https://dev.mysql.com/downloads/mysql/
+
+## MySQL용 GUI 클라이언트 설치하기
+> heidsql 
+https://www.heidisql.com/
+> workbench
+https://dev.mysql.com/downloads/workbench/
+## 데이터 DUMP
+www.hanbit.co.kr/exam/2231
+(한빛 SQL 첫걸음)
+## 설치후 기본 세팅
+```
+> mysql -uroot -p
+Enter Password: 
+```
+```
+mysql> show database;
+mysql> use sample;
+mysql> SELECT * FROM sample21;
+mysql> exit; 
+```
+
 
 # DBMS 란?
+## Database Management System
+## 종류
 
+## 제품들
 # SQL이란?
 
 ## SELECT 기본 문법
