@@ -3,13 +3,15 @@
 > https://dev.mysql.com/downloads/mysql/
 
 ## MySQL용 GUI 클라이언트 설치하기
-> heidsql 
+> heidsql     
 https://www.heidisql.com/
-> workbench
+> workbench    
 https://dev.mysql.com/downloads/workbench/
+
 ## 데이터 DUMP
 www.hanbit.co.kr/exam/2231
 (한빛 SQL 첫걸음)
+
 ## 설치후 기본 세팅
 ```
 > mysql -uroot -p
