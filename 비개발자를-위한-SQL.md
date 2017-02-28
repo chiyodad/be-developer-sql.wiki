@@ -16,16 +16,19 @@ https://www.sequelpro.com/
 www.hanbit.co.kr/exam/2231
 
 ### 설치후 기본 세팅
+* 데이터 베이스 접속
 ```
 > mysql -uroot -p
 Enter Password: 
 ```
+* sample 데이터베이스 사용
 ```
 mysql> show database;
 mysql> use sample;
 mysql> SELECT * FROM sample21;
 mysql> exit; 
 ```
+* Dump 파일 임포트
 ```
 > mysql -uroot -p < sample.dump
 Enter Password
