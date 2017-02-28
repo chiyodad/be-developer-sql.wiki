@@ -11,7 +11,7 @@ https://dev.mysql.com/downloads/workbench/
 https://www.sequelpro.com/
 
 
-### 데이터 DUMP
+### 데이터 DUMP 다운로드
 > SQL 첫걸음(한빛미디어)
 www.hanbit.co.kr/exam/2231
 
@@ -26,7 +26,10 @@ mysql> use sample;
 mysql> SELECT * FROM sample21;
 mysql> exit; 
 ```
-
+```
+> mysql -uroot -p < sample.dump
+Enter Password
+```
 # DBMS 란?
 ## Database Management System
 ## 종류
