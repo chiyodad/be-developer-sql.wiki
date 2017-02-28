@@ -9,8 +9,9 @@ https://www.heidisql.com/
 https://dev.mysql.com/downloads/workbench/
 
 ## 데이터 DUMP
+> SQL 첫걸음(한빛미디어)
 www.hanbit.co.kr/exam/2231
-(한빛 SQL 첫걸음)
+
 
 ## 설치후 기본 세팅
 ```
