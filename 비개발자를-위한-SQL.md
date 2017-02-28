@@ -3,10 +3,13 @@
 > https://dev.mysql.com/downloads/mysql/
 
 ### MySQL용 GUI 클라이언트 설치하기
-> heidsql     
+> heidsql(window 전용)     
 https://www.heidisql.com/   
 > workbench    
-https://dev.mysql.com/downloads/workbench/
+https://dev.mysql.com/downloads/workbench/   
+> Sequelpro
+https://www.sequelpro.com/
+
 
 ### 데이터 DUMP
 > SQL 첫걸음(한빛미디어)
